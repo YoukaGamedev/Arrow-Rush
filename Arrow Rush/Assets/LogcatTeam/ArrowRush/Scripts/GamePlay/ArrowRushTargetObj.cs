@@ -85,14 +85,14 @@ namespace Logcat.ArrowRush
 
             if (isHead)
             {
-                ArrowRushLevelManager.I.AddCoins(1, targetMarker.position, Vector3.zero);
+                // ArrowRushLevelManager.I.AddCoins(1, targetMarker.position, Vector3.zero);
                 //ArrowRushLevelManager.I.AddCoins(3, targetMarker.position, Vector3.zero);
                 //ArrowRushLevelManager.I.AddCoins(0, targetMarker.position, Vector3.zero);
             }
             else
             {
                 //ArrowRushLevelManager.I.AddCoins(1, targetMarker.position, Vector3.zero);
-                ArrowRushLevelManager.I.AddCoins(3, targetMarker.position, Vector3.zero);
+                // ArrowRushLevelManager.I.AddCoins(3, targetMarker.position, Vector3.zero);
             }
 
             if (!IsFinished())

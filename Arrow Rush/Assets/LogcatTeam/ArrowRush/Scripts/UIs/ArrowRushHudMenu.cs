@@ -34,20 +34,20 @@ namespace Logcat.ArrowRush
             {
                 ArrowRushLevelManager.Load();
             }
-            else if (string.Compare(button.name, "SkipButton") == 0)
-            {
-                if (ArrowRushAdsHandler.I.IsRewardBasedVideoLoaded())
-                {
-                    ArrowRushAdsHandler.I.ShowVideoAds(0, -1, HandleOnRewaredCallBack);
-                }
-                else
-                {
-                    ArrowRushUnavailableButtonBehavior adButtonBehavior = button.GetComponent<ArrowRushUnavailableButtonBehavior>();
-                    if (adButtonBehavior != null)
-                        adButtonBehavior.StartBehaviour();
-                }
+            // else if (string.Compare(button.name, "SkipButton") == 0)
+            // {
+            //     // if (ArrowRushAdsHandler.I.IsRewardBasedVideoLoaded())
+            //     // {
+            //     //     ArrowRushAdsHandler.I.ShowVideoAds(0, -1, HandleOnRewaredCallBack);
+            //     // }
+            //     else
+            //     {
+            //         ArrowRushUnavailableButtonBehavior adButtonBehavior = button.GetComponent<ArrowRushUnavailableButtonBehavior>();
+            //         if (adButtonBehavior != null)
+            //             adButtonBehavior.StartBehaviour();
+            //     }
 
-            }
+            // }
         }
 
         private void HandleOnRewaredCallBack(int p, bool success)

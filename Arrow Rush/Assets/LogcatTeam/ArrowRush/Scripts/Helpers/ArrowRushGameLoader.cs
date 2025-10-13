@@ -18,14 +18,14 @@ namespace Logcat.ArrowRush
 #endif //_FINALVE
 
             ArrowRushRateInAppReview.Initialize();
-            ArrowRushAdsHandler.Initialize();
+            // ArrowRushAdsHandler.Initialize();
             if (ArrowRushMenuHandler.I == null && UIPrefab != null)
                 Instantiate<ArrowRushMenuHandler>(UIPrefab);
         }
 
-        protected virtual void Start()
-        {
-            ArrowRushAdsHandler.Initialize();
-        }
+        // protected virtual void Start()
+        // {
+        //     ArrowRushAdsHandler.Initialize();
+        // }
     }
 }

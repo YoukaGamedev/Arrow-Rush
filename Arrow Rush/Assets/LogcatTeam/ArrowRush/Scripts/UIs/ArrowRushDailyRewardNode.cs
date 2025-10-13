@@ -13,12 +13,12 @@ namespace Logcat.ArrowRush
         public GameObject getButton;
         public GameObject tickIcon;
 
-        public void SetUp(int id)
-        {
-            _id = id;
-            dayText.text = string.Format("DAY {0}", _id + 1);
-            rewardText.text = string.Format("{0}", rewardAmount);
-        }
+        // public void SetUp(int id)
+        // {
+        //     _id = id;
+        //     dayText.text = string.Format("DAY {0}", _id + 1);
+        //     rewardText.text = string.Format("{0}", rewardAmount);
+        // }
 
         public void UpdateStatus(int currDay)
         {

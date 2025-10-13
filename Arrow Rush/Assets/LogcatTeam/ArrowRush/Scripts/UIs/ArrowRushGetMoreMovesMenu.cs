@@ -60,17 +60,17 @@ namespace Logcat.ArrowRush
                     buyButtonBehavior.StartBehaviour();
                 }
             }
-            else if (button.name == "WatchAdsMovesButton")
-            {
-                if (ArrowRushAdsHandler.I.IsRewardBasedVideoLoaded())
-                {
-                    ArrowRushAdsHandler.I.ShowVideoAds(0, -1, OnVideoRewardedCallback);
-                }
-                else
-                {
-                    videoAdsBehavior.StartBehaviour();
-                }
-            }
+            // else if (button.name == "WatchAdsMovesButton")
+            // {
+            //     // if (ArrowRushAdsHandler.I.IsRewardBasedVideoLoaded())
+            //     // {
+            //     //     ArrowRushAdsHandler.I.ShowVideoAds(0, -1, OnVideoRewardedCallback);
+            //     // }
+            //     if
+            //     {
+            //         videoAdsBehavior.StartBehaviour();
+            //     }
+            // }
         }
 
         private void OnVideoRewardedCallback(int p, bool success)

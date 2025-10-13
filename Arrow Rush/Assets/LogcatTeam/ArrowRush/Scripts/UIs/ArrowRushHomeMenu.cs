@@ -13,10 +13,10 @@ namespace Logcat.ArrowRush
             base.Awake();
         }
 
-        private void Start()
-        {
-            _helper.AddMenu(ArrowRushMenuHandler.I.GetMenu(typeof(ArrowRushSignMenu)));
-        }
+        // private void Start()
+        // {
+        //     _helper.AddMenu(ArrowRushMenuHandler.I.GetMenu(typeof(ArrowRushSignMenu)));
+        // }
 
         public override void Update()
         {
@@ -28,18 +28,18 @@ namespace Logcat.ArrowRush
             UpdateStatus();
         }
 
-        public override void Enable(bool bEnable)
-        {
-            base.Enable(bEnable);
+        // public override void Enable(bool bEnable)
+        // {
+        //     base.Enable(bEnable);
 
-            if (bEnable)
-            {
-                if (ArrowRushSignMenu.ShouldShowDailyReward())
-                {
-                    ArrowRushMenuHandler.I.GetMenu(typeof(ArrowRushSignMenu)).Enable(true);
-                }
-            }
-        }
+        //     if (bEnable)
+        //     {
+        //         if (ArrowRushSignMenu.ShouldShowDailyReward())
+        //         {
+        //             ArrowRushMenuHandler.I.GetMenu(typeof(ArrowRushSignMenu)).Enable(true);
+        //         }
+        //     }
+        // }
 
         private void UpdateStatus()
         {

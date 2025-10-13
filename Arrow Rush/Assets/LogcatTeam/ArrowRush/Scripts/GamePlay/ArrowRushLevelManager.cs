@@ -8,7 +8,7 @@ namespace Logcat.ArrowRush
     {
         public static ArrowRushLevelManager I = null;
         public ArrowRushLevelEntity levelEntity;
-        public ArrowRushMoneyReward coinRewardPrefab;
+        // public ArrowRushMoneyReward coinRewardPrefab;
 
         [SerializeField] private ArrowRushCombineEffect _winEffect;
         private ArrowRushHomeMenu _homeUI;
@@ -17,7 +17,7 @@ namespace Logcat.ArrowRush
         private bool _isGameReady = false;
         private bool _isGameFinished = false;
         private float _stateTimer = 0.0f;
-        private int _collectedCoins = 0;
+        // private int _collectedCoins = 0;
 
         // Increase speed for finishing state
         public static float SpeedFactor
@@ -83,8 +83,8 @@ namespace Logcat.ArrowRush
             _stateTimer = 0.0f;
             //_hudUI.Enable(true);
             _homeUI.Enable(true);
-            _collectedCoins = 0;
-            _hudUI.collectedCoinsText.text = _collectedCoins.ToString();
+            // _collectedCoins = 0;
+            // _hudUI.collectedCoinsText.text = _collectedCoins.ToString();
         }
 
         public void OnAddMoreMoves(int moves)
@@ -142,11 +142,11 @@ namespace Logcat.ArrowRush
                     }
                 }
 
-                ArrowRushShowingIAdMenu.ShowAd("EndGame", false);
-                while (ArrowRushShowingIAdMenu.I.IsEnabled())
-                    yield return null;
+                // ArrowRushShowingIAdMenu.ShowAd("EndGame", false);
+                // // while (ArrowRushShowingIAdMenu.I.IsEnabled())
+                //      yield return null;
 
-                ArrowRushMenuHandler.I.GetMenu<ArrowRushWinMenu>().ShowWin(GetCoinsCollected());
+                ArrowRushMenuHandler.I.GetMenu<ArrowRushWinMenu>();
             }
             else
             {
@@ -154,30 +154,31 @@ namespace Logcat.ArrowRush
             }
 
             ArrowRushUserData.UpdateCurrLevel();
+            ScoreManagerGINVO.Instance.SubmitPlayerScore(ArrowRushUserData.GetCurrLevel());
         }
 
         public ArrowRushHudMenu GetHud() { return _hudUI; }
-        public int GetCoinsCollected() { return _collectedCoins; }
+        // public int GetCoinsCollected() { return _collectedCoins; }
 
         public bool CanClick()
         {
             return IsGameStarted() && !_hudUI.movesHandler.IsOutOfMoves() && !IsGameFinished();
         }
 
-        public void AddCoins(int coins, Vector3 wp, Vector3 randomOffsetPos)
-        {
-            if (coins <= 0)
-                return;
+        // public void AddCoins(int coins, Vector3 wp, Vector3 randomOffsetPos)
+        // {
+        //     if (coins <= 0)
+        //         return;
 
-            for (int q = 0; q < coins; q++)
-            {
-                ArrowRushMoneyReward r = Instantiate<ArrowRushMoneyReward>(coinRewardPrefab);
-                r.Add(wp + randomOffsetPos * Random.value);
-            }
+        //     for (int q = 0; q < coins; q++)
+        //     {
+        //         ArrowRushMoneyReward r = Instantiate<ArrowRushMoneyReward>(coinRewardPrefab);
+        //         r.Add(wp + randomOffsetPos * Random.value);
+        //     }
 
-            _collectedCoins += coins;
-            _hudUI.collectedCoinsText.text = _collectedCoins.ToString();
-        }
+        //     _collectedCoins += coins;
+        //     // _hudUI.collectedCoinsText.text = _collectedCoins.ToString();
+        // }
 
         private void OnDestroy()
         {

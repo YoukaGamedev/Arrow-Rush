@@ -646,6 +646,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: CoinBar
       objectReference: {fileID: 0}
+    - target: {fileID: 7062407554169577485, guid: c3d599d6464c441769a26cb0f89e9dca,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

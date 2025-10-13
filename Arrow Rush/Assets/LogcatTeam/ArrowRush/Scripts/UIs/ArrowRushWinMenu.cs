@@ -97,19 +97,19 @@ namespace Logcat.ArrowRush
             {
                 CollectCoins(false);
             }
-            else if (string.Compare(button.name, "WatchAdsButton") == 0)
-            {
-                if (ArrowRushAdsHandler.I.IsRewardBasedVideoLoaded())
-                {
-                    ArrowRushAdsHandler.I.ShowVideoAds(0, -1, OnRewarded);
-                }
-                else
-                {
-                    ArrowRushUnavailableButtonBehavior buttonBehavior = button.GetComponent<ArrowRushUnavailableButtonBehavior>();
-                    if (buttonBehavior != null)
-                        buttonBehavior.StartBehaviour();
-                }
-            }
+            // else if (string.Compare(button.name, "WatchAdsButton") == 0)
+            // {
+            //     if (ArrowRushAdsHandler.I.IsRewardBasedVideoLoaded())
+            //     {
+            //         ArrowRushAdsHandler.I.ShowVideoAds(0, -1, OnRewarded);
+            //     }
+            //     else
+            //     {
+            //         ArrowRushUnavailableButtonBehavior buttonBehavior = button.GetComponent<ArrowRushUnavailableButtonBehavior>();
+            //         if (buttonBehavior != null)
+            //             buttonBehavior.StartBehaviour();
+            //     }
+            // }
         }
     }
 }
