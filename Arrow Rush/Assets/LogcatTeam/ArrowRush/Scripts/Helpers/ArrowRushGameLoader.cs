@@ -26,6 +26,6 @@ namespace Logcat.ArrowRush
         // protected virtual void Start()
         // {
         //     ArrowRushAdsHandler.Initialize();
-        // }
+        // }/
     }
 }

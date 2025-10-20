@@ -82,7 +82,7 @@ namespace Logcat.ArrowRush
             _isGameReady = true;
             _stateTimer = 0.0f;
             //_hudUI.Enable(true);
-            _homeUI.Enable(true);
+            // _homeUI.Enable(true);
             // _collectedCoins = 0;
             // _hudUI.collectedCoinsText.text = _collectedCoins.ToString();
         }
